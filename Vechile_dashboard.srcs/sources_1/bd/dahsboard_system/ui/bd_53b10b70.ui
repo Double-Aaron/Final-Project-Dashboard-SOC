@@ -1,0 +1,65 @@
+{
+   "ActiveEmotionalView":"Default View",
+   "Default View_ScaleFactor":"0.822204",
+   "Default View_TopLeft":"2407,-555",
+   "ExpandedHierarchyInLayout":"",
+   "guistr":"# # String gsaved with Nlview 7.5.8 2022-09-21 7111 VDI=41 GEI=38 GUI=JA:10.0 TLS
+#  -string -flagsOSRD
+preplace port DDR -pg 1 -lvl 8 -x 2860 -y -180 -defaultsOSRD
+preplace port FIXED_IO -pg 1 -lvl 8 -x 2860 -y -150 -defaultsOSRD
+preplace port btns_4bits -pg 1 -lvl 8 -x 2860 -y -830 -defaultsOSRD
+preplace port leds_4bits -pg 1 -lvl 8 -x 2860 -y -590 -defaultsOSRD
+preplace port sws_4bits -pg 1 -lvl 8 -x 2860 -y -690 -defaultsOSRD
+preplace port hdmi_out -pg 1 -lvl 8 -x 2860 -y -310 -defaultsOSRD
+preplace inst processing_system7_0 -pg 1 -lvl 1 -x 570 -y -70 -defaultsOSRD
+preplace inst ps7_0_axi_periph -pg 1 -lvl 3 -x 1370 -y 60 -defaultsOSRD
+preplace inst rst_ps7_0_50M -pg 1 -lvl 2 -x 1000 -y 110 -defaultsOSRD
+preplace inst gpio_buttons -pg 1 -lvl 1 -x 570 -y -830 -defaultsOSRD
+preplace inst gpio_switches -pg 1 -lvl 1 -x 570 -y -690 -defaultsOSRD
+preplace inst gpio_leds -pg 1 -lvl 1 -x 570 -y -550 -defaultsOSRD
+preplace inst clk_wiz_0 -pg 1 -lvl 4 -x 1660 -y -290 -defaultsOSRD
+preplace inst util_vector_logic_0 -pg 1 -lvl 5 -x 1970 -y -460 -defaultsOSRD
+preplace inst rgb2dvi_1 -pg 1 -lvl 7 -x 2710 -y -400 -defaultsOSRD
+preplace inst vehicle_dashboard_0 -pg 1 -lvl 1 -x 570 -y -300 -defaultsOSRD
+preplace inst video_generator_0 -pg 1 -lvl 6 -x 2370 -y -230 -defaultsOSRD
+preplace netloc clk_wiz_0_clk_out1 1 4 3 NJ -300 2170 -400 2550
+preplace netloc clk_wiz_0_locked 1 4 1 1760 -460n
+preplace netloc processing_system7_0_FCLK_CLK0 1 0 6 340 40 820 10 1220J -280 1570J -370 N -370 2190
+preplace netloc processing_system7_0_FCLK_RESET0_N 1 1 1 760 -20n
+preplace netloc rst_ps7_0_50M_peripheral_aresetn 1 0 3 350 -440 760J -400 1180
+preplace netloc rst_ps7_0_50M_peripheral_reset 1 2 2 1190 -300 N
+preplace netloc util_vector_logic_0_Res 1 5 2 2210 -410 2580
+preplace netloc video_generator_0_hsync 1 6 1 2530 -420n
+preplace netloc video_generator_0_rgb 1 6 1 2540 -440n
+preplace netloc video_generator_0_video_active 1 6 1 2570 -380n
+preplace netloc video_generator_0_vsync 1 6 1 2560 -400n
+preplace netloc vehicle_dashboard_0_speed_out 1 1 5 NJ -380 NJ -380 NJ -380 1770J -280 N
+preplace netloc vehicle_dashboard_0_rpm_out 1 1 5 NJ -360 NJ -360 NJ -360 1750J -260 N
+preplace netloc vehicle_dashboard_0_gear_out 1 1 5 770J -440 NJ -440 NJ -440 1780J -240 N
+preplace netloc vehicle_dashboard_0_fuel_out 1 1 5 800J -370 NJ -370 1560J -400 1790J -380 2200
+preplace netloc vehicle_dashboard_0_temperature_out 1 1 5 790J -420 NJ -420 NJ -420 1810J -350 2160
+preplace netloc vehicle_dashboard_0_low_fuel_out 1 1 5 780J -430 NJ -430 NJ -430 1820J -400 2120
+preplace netloc vehicle_dashboard_0_overheat_out 1 1 5 810J -410 NJ -410 NJ -410 1800J -360 2150
+preplace netloc vehicle_dashboard_0_redline_out 1 1 5 820J -390 NJ -390 NJ -390 NJ -390 2180
+preplace netloc vehicle_dashboard_0_ignition_out 1 1 5 NJ -220 NJ -220 NJ -220 NJ -220 2140
+preplace netloc gpio_buttons_GPIO 1 1 7 NJ -830 NJ -830 NJ -830 N -830 N -830 N -830 N
+preplace netloc gpio_leds_GPIO 1 1 7 NJ -550 NJ -550 NJ -550 1760 -590 N -590 N -590 N
+preplace netloc gpio_switches_GPIO 1 1 7 NJ -690 NJ -690 NJ -690 N -690 N -690 N -690 N
+preplace netloc processing_system7_0_DDR 1 1 7 NJ -120 1200 -130 N -130 N -130 2130 -60 2530 -180 N
+preplace netloc processing_system7_0_FIXED_IO 1 1 7 NJ -100 1210 -120 N -120 N -120 2120 -50 2580 -150 N
+preplace netloc processing_system7_0_M_AXI_GP0 1 1 2 NJ -60 N
+preplace netloc ps7_0_axi_periph_M00_AXI 1 0 4 360 -470 NJ -470 NJ -470 1520
+preplace netloc ps7_0_axi_periph_M01_AXI 1 0 4 380 -460 NJ -460 NJ -460 1530
+preplace netloc ps7_0_axi_periph_M02_AXI 1 0 4 370 -450 NJ -450 NJ -450 1540
+preplace netloc ps7_0_axi_periph_M03_AXI 1 0 4 360 -910 NJ -910 NJ -910 1550
+preplace netloc rgb2dvi_1_TMDS 1 7 1 2840 -400n
+levelinfo -pg 1 -50 570 1000 1370 1660 1970 2370 2710 2860
+pagesize -pg 1 -db -bbox -sgen -160 -1060 3300 600
+"
+}
+{
+   "da_axi4_cnt":"4",
+   "da_board_cnt":"7",
+   "da_clkrst_cnt":"1",
+   "da_ps7_cnt":"1"
+}

@@ -16,4 +16,3 @@ to display and monitor data in an organized way.
 The goal of this project is to make data easier to view,
 understand, and monitor through a simple dashboard.
 
-## Project Demonstration
